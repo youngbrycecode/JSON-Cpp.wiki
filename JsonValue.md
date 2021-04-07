@@ -28,4 +28,7 @@ JsonValue value(10);
 
 //update the value to something new
 value.updateValue("New string value!");
+
+//print it to the screen
+std::cout << value.stringValue << "\n";
 ```
