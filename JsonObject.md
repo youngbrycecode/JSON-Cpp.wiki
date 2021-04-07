@@ -14,7 +14,12 @@ To add elements to the JsonObject, use `jsonObject->addValue("nodeName", newJson
 Example code:
 
 ```
+//create json string on heap because ownership will be transfered
 JsonValue* str1 = new JsonValue("string!");
+
+//create json object from file loader
 JsonObject* object = jsonFile.getHead();
+
+//add json value to object with the key "newString!"
 object->addValue("newString!", str1);
 ```
