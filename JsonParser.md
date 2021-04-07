@@ -13,5 +13,5 @@ Note! The input needs to be a char*, not a string, or a const char* because of t
 To parse the Json into a usable format use the following call.
 ```
 JsonValue jsonStructure;
-parser.parse(&jsonStructure);
+parser.parseJson(&jsonStructure);
 ```
